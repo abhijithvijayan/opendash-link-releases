@@ -2,8 +2,8 @@
 
 Signed release builds of **OpenDash Link**, the part of
 [OpenDash](https://github.com/abhijithvijayan/opendash) that carries
-over-the-air updates: it lets a scooter fetch OpenDash's updates over its own
-mobile data.
+over-the-air updates: a second route to OpenDash's updates, for where the
+usual one is blocked.
 
 You do not need to download anything from here. OpenDash and the
 [OpenDash Companion](https://github.com/abhijithvijayan/opendash-companion)
